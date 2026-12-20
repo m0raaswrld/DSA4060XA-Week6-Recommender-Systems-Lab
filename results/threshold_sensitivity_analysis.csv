@@ -1,0 +1,9 @@
+Relevance_Threshold,Model,Precision@3,Recall@3,NDCG@3
+>=4,Popularity Baseline,0.0667,0.2,0.1
+>=4,Content-Based,0.0667,0.2,0.2
+>=4,Item-Based CF,0.0,0.0,0.0
+>=4,User-Based CF (Bonus),0.0667,0.2,0.1
+==5,Popularity Baseline,0.0,0.0,0.0
+==5,Content-Based,0.1667,0.5,0.5
+==5,Item-Based CF,0.0,0.0,0.0
+==5,User-Based CF (Bonus),0.0,0.0,0.0

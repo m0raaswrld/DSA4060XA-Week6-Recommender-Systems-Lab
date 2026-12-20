@@ -1,0 +1,5 @@
+Model,MAE,RMSE,Precision@3,Recall@3,NDCG@3,Coverage,Novelty,Diversity
+Popularity Baseline,1.0859,1.201,0.0667,0.2,0.1,0.35,1.6894,0.7361
+Content-Based,1.0939,1.3807,0.0667,0.2,0.2,0.7,1.3436,0.5417
+Item-Based CF,0.9243,1.0697,0.0,0.0,0.0,0.85,1.6948,0.7802
+User-Based CF (Bonus),1.0531,1.1729,0.0667,0.2,0.1,0.35,1.6894,0.7361

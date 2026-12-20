@@ -1,0 +1,13 @@
+K,Model,Precision,Recall,NDCG
+1,Popularity Baseline,0.0,0.0,0.0
+1,Content-Based,0.2,0.2,0.2
+1,Item-Based CF,0.0,0.0,0.0
+1,User-Based CF (Bonus),0.0,0.0,0.0
+3,Popularity Baseline,0.0667,0.2,0.1
+3,Content-Based,0.0667,0.2,0.2
+3,Item-Based CF,0.0,0.0,0.0
+3,User-Based CF (Bonus),0.0667,0.2,0.1
+5,Popularity Baseline,0.04,0.2,0.1
+5,Content-Based,0.08,0.4,0.2774
+5,Item-Based CF,0.04,0.2,0.0774
+5,User-Based CF (Bonus),0.08,0.4,0.1774
